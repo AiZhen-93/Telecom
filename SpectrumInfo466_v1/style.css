@@ -6281,6 +6281,58 @@ td.n257-column .combo-value {
     line-height: inherit;
 }
 
+.telecom-network-type.is-pending {
+    display: none;
+}
+
+.telecom-network-type.is-flying-target {
+    visibility: hidden;
+}
+
+.telecom-network-type.is-glowing {
+    position: relative;
+    animation: telecom-network-glow 5s ease-in-out;
+}
+
+.telecom-network-type.is-glowing::after {
+    position: absolute;
+    inset: 0;
+    color: transparent;
+    background: linear-gradient(105deg, transparent 25%, #fff 50%, transparent 75%) 100% 0 / 300% 100%;
+    background-clip: text;
+    content: "5G SA";
+    pointer-events: none;
+    animation: telecom-network-shine 1.25s linear 4;
+}
+
+.telecom-network-flight {
+    position: fixed;
+    z-index: 1100;
+    color: #ff7ac8;
+    font-weight: 900;
+    white-space: nowrap;
+    text-shadow: 0 0 0.3em rgba(255, 45, 163, 0.95), 0 0 0.85em rgba(230, 25, 142, 0.8);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+@keyframes telecom-network-glow {
+    0%, 100% { text-shadow: none; }
+    15%, 45%, 75% { text-shadow: 0 0 0.35em #ff53b0, 0 0 0.9em #e6198e; }
+}
+
+@keyframes telecom-network-shine {
+    from { background-position: 100% 0; }
+    to { background-position: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .telecom-network-type.is-glowing,
+    .telecom-network-type.is-glowing::after {
+        animation: none;
+    }
+}
+
 @container (max-width: 30rem) {
     .telecom-network-type {
         display: none;

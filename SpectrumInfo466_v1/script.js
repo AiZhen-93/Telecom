@@ -876,6 +876,8 @@ if (homePage) {
     const earthquakeStatusButton = homePage.querySelector(".earthquake-status-button");
     const telecomCarrier = homePage.querySelector(".telecom-carrier");
     const telecomCarrierName = homePage.querySelector(".telecom-carrier-name");
+    const telecomNetworkType = homePage.querySelector(".telecom-network-type");
+    const signalBars = homePage.querySelector(".signal-bars");
     const statusLineLink = homePage.querySelector(".status-line-link");
     const newsBody = homePage.querySelector("#homeNewsBody");
     const newsToggle = homePage.querySelector("#homeNewsToggle");
@@ -890,6 +892,74 @@ if (homePage) {
         target.classList.remove("is-tooltip-open");
         target.setAttribute("aria-expanded", "false");
     };
+
+    let networkRevealReady = false;
+    let networkRevealStarted = false;
+    const revealNetworkType = async () => {
+        if (!telecomNetworkType || !telecomCarrier || !networkRevealReady || networkRevealStarted
+            || !earthquakeStatusButton?.classList.contains("is-online")) {
+            return;
+        }
+        networkRevealStarted = true;
+        telecomNetworkType.classList.remove("is-pending");
+        telecomNetworkType.classList.add("is-flying-target");
+
+        if (getComputedStyle(telecomNetworkType).display === "none"
+            || window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            || typeof telecomNetworkType.animate !== "function") {
+            telecomNetworkType.classList.remove("is-flying-target");
+            return;
+        }
+
+        const target = telecomNetworkType.getBoundingClientRect();
+        const font = getComputedStyle(telecomNetworkType);
+        const overlay = document.createElement("span");
+        overlay.className = "telecom-network-flight";
+        overlay.textContent = telecomNetworkType.textContent;
+        overlay.style.fontFamily = font.fontFamily;
+        overlay.style.fontSize = font.fontSize;
+        overlay.style.fontWeight = font.fontWeight;
+        overlay.style.lineHeight = font.lineHeight;
+        document.body.append(overlay);
+
+        const overlayBounds = overlay.getBoundingClientRect();
+        const scale = Math.min(
+            window.innerWidth * 0.88 / overlayBounds.width,
+            window.innerHeight * 0.72 / overlayBounds.height,
+        );
+        const center = { left: "50vw", top: "50vh" };
+        const animation = overlay.animate([
+            { ...center, opacity: 0, transform: `translate(-50%, -50%) scale(${scale * 0.8})`, offset: 0 },
+            { ...center, opacity: 1, transform: `translate(-50%, -50%) scale(${scale})`, offset: 0.15 },
+            { ...center, opacity: 1, transform: `translate(-50%, -50%) scale(${scale})`, offset: 0.4 },
+            { left: `${target.left + target.width / 2}px`, top: `${target.top + target.height / 2}px`, opacity: 1, transform: "translate(-50%, -50%) scale(1)", offset: 1 },
+        ], { duration: 1600, easing: "ease-in-out", fill: "forwards" });
+
+        try {
+            await animation.finished;
+        } catch (_error) {
+            // A cancelled animation still restores the status text.
+        } finally {
+            overlay.remove();
+            telecomNetworkType.classList.remove("is-flying-target");
+            if (telecomCarrier.dataset.signalLevel !== "0" && getComputedStyle(telecomNetworkType).display !== "none") {
+                telecomNetworkType.classList.add("is-glowing");
+                window.setTimeout(() => telecomNetworkType.classList.remove("is-glowing"), 5000);
+            }
+        }
+    };
+
+    if (telecomNetworkType) {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            telecomNetworkType.classList.remove("is-pending");
+            networkRevealStarted = true;
+        } else {
+            window.setTimeout(() => {
+                networkRevealReady = true;
+                revealNetworkType();
+            }, 3000 + Math.random() * 7000);
+        }
+    }
 
     if (earthquakeStatusButton) {
         const earthquakeStatusTooltip = earthquakeStatusButton.querySelector(".status-tooltip");
@@ -914,6 +984,7 @@ if (homePage) {
 
             telecomCarrier.dataset.signalLevel = String(level);
             telecomCarrierName.textContent = level > 0 ? "愛蓁電信" : "沒有服務";
+            signalBars?.setAttribute("aria-label", level > 0 ? `訊號 ${level} 格` : "訊號未連線");
             telecomCarrier.setAttribute("aria-label", level > 0 ? `強震即時警報延遲 ${Math.round(latency)}ms` : "強震即時警報無法連線");
         };
         const setEarthquakeStatus = (isOnline) => {
@@ -942,6 +1013,7 @@ if (homePage) {
         subscribeToEarthquakeAlertStatus((status) => {
             updateCarrierSignal(status.latencyMs);
             setEarthquakeStatus(status.isOnline);
+            revealNetworkType();
         });
     }
 
