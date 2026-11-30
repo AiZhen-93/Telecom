@@ -6127,6 +6127,7 @@ td.n257-column .combo-value {
 
 .telecom-statusbar {
     display: flex;
+    container-type: inline-size;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
@@ -6272,8 +6273,18 @@ td.n257-column .combo-value {
     display: inline-flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 0.42rem;
     white-space: nowrap;
+}
+
+.telecom-network-type {
+    font-size: inherit;
+    line-height: inherit;
+}
+
+@container (max-width: 30rem) {
+    .telecom-network-type {
+        display: none;
+    }
 }
 
 .signal-bars {
@@ -6281,6 +6292,7 @@ td.n257-column .combo-value {
     align-items: flex-end;
     gap: 0.12rem;
     height: 0.9rem;
+    margin-right: 0.42rem;
 }
 
 .signal-bars i {
@@ -6314,7 +6326,7 @@ td.n257-column .combo-value {
     box-shadow: inset 0 0 0 1px rgba(223, 248, 255, 0.05);
 }
 
-.telecom-carrier[data-signal-level="0"] .signal-bars {
+.telecom-carrier[data-signal-level="0"] :is(.signal-bars, .telecom-network-type) {
     display: none;
 }
 
