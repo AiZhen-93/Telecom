@@ -1,5 +1,35 @@
 window.homeNewsData = [
   {
+    "source": "業者",
+    "date": "2026/11/30",
+    "category": "核網升級",
+    "operator": "中華",
+    "area": "台北等八縣市",
+    "site": "部分",
+    "content": "宣布即將開放5G SA服務，率先佈建涵蓋全台八都都會區及重要商圈、交通樞紐等人潮聚集地點",
+    "link": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1130-1940?year=2026&month=11&category=86F3795F01B14D7FADFD148D9FC695EA&list=%7B8DAECF69-AEF0-4F1B-B066-3306E547C0CC%7D"
+  },
+  {
+    "source": "業者",
+    "date": "2026/11/30",
+    "category": "核網升級",
+    "operator": "台哥大",
+    "area": "全區",
+    "site": "多數",
+    "content": "宣布將於明日(12/1) 上午11:00正式推出「5G+行動上網服務」，5G SA上傳速度最高提升40%",
+    "link": "https://corp.taiwanmobile.com/press-release/news/press_20261130_034034.html"
+  },
+  {
+    "source": "業者",
+    "date": "2026/11/30",
+    "category": "核網升級",
+    "operator": "遠傳",
+    "area": "大型場館",
+    "site": "少數",
+    "content": "全台首發5G SA應用「遠傳超5G」，12月起於台北大巨蛋、台北小巨蛋及高雄世運主場館等三大場館推出",
+    "link": "https://corporate.fetnet.net/content/corp/tw/LatestNews/LatestNews_Contents.html?uuid=0a9e90fe-6460-4193-ad80-ebf65a9416b3"
+  },
+  {
     "source": "實測",
     "date": "2026/11/16",
     "category": "參數調整",
