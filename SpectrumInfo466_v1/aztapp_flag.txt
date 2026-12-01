@@ -1,7 +1,7 @@
 Allstatus: 0
-Version: 0.9.9 (530)
+Version: 0.9.9 (537)
 Forceupdate: 0
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-0.9.9-530.apk
-WhatsNew: (1) 改善高通晶片站台定位演算法 (2) 新增三大業者5G SA稱號 (3) 修正5G SA，CA頻段燈號顯示問題 (4) 改善台哥大5G SA，NR CA推測(MTK晶片) (5) 改善於特殊場景頻繁通知的問題 (6) 改善海外業者TDD頻段顯示
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-0.9.9-537.apk
+WhatsNew: (1) [MTK晶片]修復5G SA FDD頻段TA距離值丟失問題 (2) [MTK晶片]增加5G SA TA值0的虛假判斷 (3) [MTK晶片]增加個別5G頻段頻寬顯示 (4) [MTK晶片][進階功能]修復5G SA CA推測頻段與shizuku頻段衝突問題 (5) 修復5G SA GPS軌跡無RSRP訊號色點問題 (6) 修復iPv6網路無法正常進行連續上傳測速的問題
 Announcement: 慶祝5G SA開台！於社群曬出App 5G SA訊號截圖，免費送30天完整功能授權！
 
