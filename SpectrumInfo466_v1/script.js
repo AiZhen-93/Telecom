@@ -80,7 +80,7 @@ const subscribeToSitePreferences = (handler) => {
 
 applySitePreferences();
 
-const siteVersion = "v1.5.1";
+const siteVersion = "v1.5.2";
 const updateSiteVersion = () => {
     document.querySelectorAll("[data-site-version]").forEach((versionElement) => {
         versionElement.textContent = siteVersion;
@@ -2711,6 +2711,48 @@ if (spectrumPage) {
         input.addEventListener("change", applySpectrumFilters);
     });
     applySpectrumFilters();
+}
+
+const allocationFilter = document.querySelector("#allocationOperatorFilter");
+if (allocationFilter) {
+    const table = document.querySelector(".spectrum-table-page .allocation-table");
+    const rows = Array.from(table.tBodies[0].rows);
+    const grid = rows.map(() => []);
+    const cells = [];
+    rows.forEach((row, rowIndex) => {
+        let col = 0;
+        Array.from(row.cells).forEach((cell) => {
+            while (grid[rowIndex][col]) col++;
+            const entry = { cell, rowIndex, col, span: cell.rowSpan };
+            cells.push(entry);
+            for (let r = rowIndex; r < Math.min(rows.length, rowIndex + cell.rowSpan); r++) {
+                for (let c = col; c < col + cell.colSpan; c++) grid[r][c] = entry;
+            }
+            col += cell.colSpan;
+        });
+    });
+    const categories = { "中華電信": "cht", "遠傳電信": "fet", "台灣大哥大": "twm" };
+    const rowOperators = rows.map((row, index) => index < 2 ? null :
+        categories[grid[index][2]?.cell.textContent.trim()] || "other");
+    const inputs = Array.from(allocationFilter.querySelectorAll('input[type="checkbox"]'));
+    const applyFilters = () => {
+        const enabled = new Set(inputs.filter(input => input.checked).map(input => input.value));
+        const visible = rows.map((row, index) => index < 2 || enabled.has(rowOperators[index]));
+        rows.forEach((row, index) => { row.hidden = !visible[index]; });
+        cells.forEach(({ cell, rowIndex, col, span }) => {
+            const targets = [];
+            for (let i = rowIndex; i < Math.min(rows.length, rowIndex + span); i++) {
+                if (visible[i]) targets.push(i);
+            }
+            if (!targets.length) return;
+            cell.rowSpan = targets.length;
+            const target = rows[targets[0]];
+            const next = cells.find(entry => entry.col > col && entry.cell.parentElement === target);
+            target.insertBefore(cell, next ? next.cell : null);
+        });
+    };
+    inputs.forEach(input => input.addEventListener("change", applyFilters));
+    applyFilters();
 }
 
 const maxSpeedPage = document.querySelector(".max-speed-page");
