@@ -8,6 +8,7 @@
     <script src="../theme-init.js"></script>
     <link rel="stylesheet" href="../style.css">
     <script src="../script.js" defer></script>
+    <script src="../sa-rollout-map.js" defer></script>
 </head>
 <body>
     <div class="site-shell">
@@ -69,12 +70,50 @@
                 <div>
                     <p class="section-kicker">5G Standalone Rollout Status</p>
                     <h1 id="saRolloutTitle">5G SA開台監測</h1>
+                    <p class="spectrum-updated">更新於: 2026/12/06</p>
                     <p class="spectrum-updated">5G NSA 雖然能快速利用既有 LTE 網路提供 5G 高速傳輸，但仍需依賴 4G 核心網，因此在低延遲、網路切片、邊緣運算、大規模物聯網及未來B5G、6G新功能的支援上有所限制，因此逐步由 NSA 邁向 SA演進是必須的方向。</p>
                 </div>
                 <div class="scan-banner sa-rollout-banner" aria-hidden="true">
                     <img src="../pic/NR_SA_Banner.jpg" alt="">
                 </div>
             </section>
+            <section class="sa-map-section" aria-label="5G SA各縣市開台狀態">
+                <h2>5G SA各縣市開台狀態</h2>
+                <div class="refarming-map-grid sa-map-grid">
+                    <article class="refarming-map-card sa-map-card sa-map-cht" data-sa-carrier="cht">
+                        <h2><img src="../pic/CHT_icon.png" alt="">中華電信</h2>
+                        <div class="refarming-legend" aria-label="中華電信開台狀態圖例">
+                            <span><i class="sa-legend-active"></i>已開台</span><span><i class="sa-legend-partial"></i>部分開台</span><span><i class="sa-legend-none"></i>未開台</span><span><i class="sa-legend-unknown"></i>不明</span>
+                        </div>
+                        <div class="refarming-map-stage" data-sa-map="cht"></div>
+                    </article>
+                    <article class="refarming-map-card sa-map-card sa-map-fet" data-sa-carrier="fet">
+                        <h2><img src="../pic/FET_icon.jpg" alt="">遠傳電信</h2>
+                        <div class="refarming-legend" aria-label="遠傳電信開台狀態圖例">
+                            <span><i class="sa-legend-active"></i>已開台</span><span><i class="sa-legend-partial"></i>部分開台</span><span><i class="sa-legend-none"></i>未開台</span><span><i class="sa-legend-unknown"></i>不明</span>
+                        </div>
+                        <div class="refarming-map-stage" data-sa-map="fet"></div>
+                    </article>
+                    <article class="refarming-map-card sa-map-card sa-map-twm" data-sa-carrier="twm">
+                        <h2><img src="../pic/TWM_icon.png" alt="">台灣大哥大</h2>
+                        <div class="refarming-legend" aria-label="台灣大哥大開台狀態圖例">
+                            <span><i class="sa-legend-active"></i>已開台</span><span><i class="sa-legend-partial"></i>部分開台</span><span><i class="sa-legend-none"></i>未開台</span><span><i class="sa-legend-unknown"></i>不明</span>
+                        </div>
+                        <div class="refarming-map-stage" data-sa-map="twm"></div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="sa-test-videos" aria-labelledby="saTestVideosTitle">
+                <h2 id="saTestVideosTitle">5G SA最新測試</h2>
+                <div class="sa-test-video-grid">
+                    <iframe src="https://www.youtube-nocookie.com/embed/bPtZAiWqrbY?rel=0" title="5G SA最新測試影片 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/jTeA60c5Q4Y?rel=0" title="5G SA最新測試影片 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/7FKiu32BdMc?rel=0" title="5G SA最新測試影片 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube-nocookie.com/embed/Je2lTbsaOSQ?rel=0" title="5G SA最新測試影片 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </section>
+
             <section class="sa-rollout-panel" aria-labelledby="saRolloutTitle">
                 <div class="sa-rollout-scroll">
                     <table class="sa-rollout-table">
@@ -113,21 +152,21 @@
                                 <th scope="row">啟用NR CA</th>
                                 <td class="sa-reason-cell">5G SA模式下手機只會連接5G基地台，沒有EN-DC雙連來進行網速疊加。欲跑出更快的速率，得靠NR CA技術，透過多個5G頻段聚合來實現。在NSA下已經廣泛啟用NR CA技術，那麼未來邁向SA亦可以直接使用。</td>
                                 <td class="sa-detail-cell sa-cht" style="--progress: 80%"><div><span>2023Q4 開始開出n78+n1 NR CA</span></div><div><span>2025Q4 NOKIA站台亦允許n1+n78 NR CA的組合</span></div><div><span>2026Q4 台北大安開出n1+n8 NR CA組合</span></div><div><span>2026Q4 台中中區開出n78+n8 NR CA組合</span></div></td>
-                                <td class="sa-detail-cell sa-fet" style="--progress: 70%"><div><span>2024Q4 於南港試開出n78+n28 NR CA</span></div><div><span>2025Q4 於淡水試開出n78+n28 NR CA</span></div><div><span>2026Q1 開始開出n38/n41，可組n78+n38/n41 NR CA</span></div><div><span>2026Q2 開始於其他地區開出n28+n78或n78+n28 NR CA</span></div></td>
-                                <td class="sa-detail-cell sa-twm" style="--progress: 85%"><div><span>2022Q4 開始開出n28+n78 NR CA</span></div><div><span>2024Q1 合併台灣之星後，開始開出n78+n78 NR CA，共100MHz</span></div><div><span>2026Q4 SA模式，n28可做為NR CA頻段</span></div></td>
+                                <td class="sa-detail-cell sa-fet" style="--progress: 70%"><div><span>2024Q4 於南港試開出n78+n28 NR CA</span></div><div><span>2025Q4 於淡水試開出n78+n28 NR CA</span></div><div><span>2026Q1 開始開出n38/n41，可組n78+n38/n41 NR CA</span></div><div><span>2026Q2 開始於其他地區開出n28+n78或n78+n28 NR CA</span></div><div><span>2026Q4 SA模式可組NR 3CA (n28+n38+n78)</span></div></td>
+                                <td class="sa-detail-cell sa-twm" style="--progress: 85%"><div><span>2022Q4 開始開出n28+n78 NR CA</span></div><div><span>2024Q1 合併台灣之星後，開始開出n78+n78 NR CA，共100MHz</span></div><div><span>2026Q4 SA模式，n28可做為NR CA頻段</span></div><div><span>2026Q4 SA模式可組NR 3CA (n78+n78n+n28)</span></div></td>
                             </tr>
                             <tr>
                                 <th scope="row">配置sib24</th>
                                 <td class="sa-reason-cell">sib24是LTE重新導向到NR的信令，UE在收到sib24後，就會去搜索其相應的5G頻點，並接入到SA，這在用戶選擇5G/4G自動連線的網路模式下是必須配置的。</td>
-                                <td class="sa-detail-cell sa-cht" style="--progress: 40%"><div><span>2023Q4 中央公園附近已配置</span></div><div><span>2026Q3 台中南屯、西屯已廣泛配置</span></div><div><span>2026Q4 雙北已部分配置</span></div><div><span>2026Q4 開始在其他縣市配置</span></div></td>
-                                <td class="sa-detail-cell sa-fet" style="--progress: 25%"><div><span>2024Q1 遠東通訊園區已配置</span></div><div><span>2026Q3 都會區域開始逐步配置</span></div><div><span>2026Q4 台中、雙北已部分配置</span></div></td>
-                                <td class="sa-detail-cell sa-twm" style="--progress: 50%"><div><span>2026Q4 完成全區部分站台配置</span></div></td>
+                                <td class="sa-detail-cell sa-cht" style="--progress: 50%"><div><span>2023Q4 中央公園附近已配置</span></div><div><span>2026Q3 台中南屯、西屯已廣泛配置</span></div><div><span>2026Q4 雙北已部分配置</span></div><div><span>2026Q4 開始在其他縣市配置</span></div></td>
+                                <td class="sa-detail-cell sa-fet" style="--progress: 30%"><div><span>2024Q1 遠東通訊園區已配置</span></div><div><span>2026Q3 都會區域開始逐步配置</span></div><div><span>2026Q4 台中、雙北已部分配置</span></div><div><span>2026Q4 開始在其他縣市部分配置</span></div></td>
+                                <td class="sa-detail-cell sa-twm" style="--progress: 100%"><div><span>2026Q4 完成全區部分站台配置</span></div></td>
                             </tr>
                             <tr>
                                 <th scope="row">佈建5GC</th>
                                 <td class="sa-reason-cell">SA服務必須依賴於5G核網(5GC)，而不再是EPC。相應的網路單元都必須佈建妥當。</td>
                                 <td class="sa-detail-cell sa-cht" style="--progress: 55%"><div><span>2026Q2 AMF未佈建或是未開放一般用戶 (N1 mode not allowed)</span></div></td>
-                                <td class="sa-detail-cell sa-fet" style="--progress: 30%"><div><span>2026Q2 AMF未佈建或是未開放一般用戶 (N1 mode not allowed)</span></div><div><span>2026Q4 已完成部分5GC佈建，可以連接</span></div></td>
+                                <td class="sa-detail-cell sa-fet" style="--progress: 30%"><div><span>2026Q2 AMF未佈建或是未開放一般用戶 (N1 mode not allowed)</span></div><div><span>2026Q4 已完成部分5GC佈建，於部分縣市市區可成功連接</span></div></td>
                                 <td class="sa-detail-cell sa-twm" style="--progress: 100%"><div><span>2026Q3 AMF未佈建或是未開放一般用戶 (N1 mode not allowed)</span></div><div><span>2026Q4 11月中已完成5GC佈建，12/1開放連接</span></div></td>
                             </tr>
                             <tr>
@@ -140,7 +179,7 @@
                             <tr>
                                 <th scope="row">更換SUCI SIM卡</th>
                                 <td class="sa-reason-cell">5G初始註冊時須使用SUCI進行身分上報</td>
-                                <td class="sa-detail-cell sa-cht" style="--progress: 50%"><div><span>2026Q4 開放5G用戶換卡，後續暫緩；預計12/4起重新開放</span></div></td>
+                                <td class="sa-detail-cell sa-cht" style="--progress: 50%"><div><span>2026Q4 開放5G用戶換卡，後續暫緩；預計12月中重新開放換卡</span></div></td>
                                 <td class="sa-detail-cell sa-fet" style="--progress: 60%"><div><span>12/1開放換卡，並可申辦場館VIP體驗(台北大巨蛋、台北小巨蛋及高雄世運主場館)</span></div></td>
                                 <td class="sa-detail-cell sa-twm" style="--progress: 70%"><div><span>12/1正式開放更換SUCI SIM卡</span></div></td>
                             </tr>
