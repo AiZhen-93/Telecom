@@ -1,5 +1,5 @@
 window.baseStationMaintenanceMeta = {
-  "updated": "2026/12/01"
+  "updated": "2026/12/06"
 };
 window.baseStationMaintenanceNotices = [
   {
@@ -3641,5 +3641,10 @@ window.baseStationMaintenanceNotices = [
     "date": "2026-12-02",
     "operator": "fet",
     "text": "遠傳守護網服務維護公告\n為使服務更完善，遠傳守護網服務預計於2026/12/03 02:00-07:00進行系統升級維護，部份守護網用戶將短暫無法異動、查詢及設定資料修改，但不影響用戶上網及偵測攔阻服務，造成不便敬請見諒，謝謝。"
+  },
+  {
+    "date": "2026-12-03",
+    "operator": "fet",
+    "text": "遠傳語音系統（VoLTE）服務維護公告\n為使服務更完善，遠傳語音系統（VoLTE）預計於2026/12/04 00:00-07:00進行系統升級維護，維護期間語音服務不受影響，若用戶語音系統（VoLTE）短暫無法註冊及發話，請用戶開啟飛航模式再關閉即可，謝謝。"
   }
 ];
