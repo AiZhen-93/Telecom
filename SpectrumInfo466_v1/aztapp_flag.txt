@@ -5,3 +5,6 @@ DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom
 WhatsNew: (1) [高通晶片] 新增5G SA的NR CA偵測(只能偵測到有無CA，頻段仍抓不到) (2) 調整頻率燈號顯示版面 (3) 調整網速圖表顯示版面 (4) 新增顯示比例建議訊息 (5) [進階功能] 改善鎖頻功能相容性 (6) 改善連接到SA基地台的通知朗讀
 Announcement: 慶祝5G SA開台！於社群曬出App 5G SA訊號截圖，免費送30天完整功能授權！
 
+==============
+Allpass: 0->正常 1->限時免費 8->緊急維護
+Forceupdate: 0->正常 1->強制更新
