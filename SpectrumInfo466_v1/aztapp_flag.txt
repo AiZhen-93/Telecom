@@ -1,4 +1,4 @@
-Allstatus: 0
+Allpass: 0
 Version: 0.9.9 (564)
 Forceupdate: 0
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-0.9.9-564.apk
