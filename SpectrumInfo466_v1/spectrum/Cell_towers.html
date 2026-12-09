@@ -82,7 +82,7 @@
                     <strong id="cellTowersMonthLabel">2026年8月</strong>
                 </div>
                 <div class="cell-towers-slider-wrap">
-                    <div class="cell-towers-slider-labels" aria-hidden="true"><span>2014年6月</span><span>2026年8月</span></div>
+                    <div class="cell-towers-slider-labels" aria-hidden="true"><span id="cellTowersFirstMonth">2014年6月</span><span id="cellTowersLastMonth">2026年11月</span></div>
                     <div class="cell-towers-slider-row">
                         <div class="cell-towers-slider-controls" role="group" aria-label="月份切換控制">
                             <button class="cell-towers-step-button" id="cellTowersPreviousButton" type="button" aria-label="上一個有資料的月份" title="上一個有資料的月份"><span aria-hidden="true">‹</span></button>
@@ -216,6 +216,8 @@
 
             slider.max = String(months.length - 1);
             slider.value = String(months.length - 1);
+            page.querySelector("#cellTowersFirstMonth").textContent = monthLabel(months[0]);
+            page.querySelector("#cellTowersLastMonth").textContent = monthLabel(months[months.length - 1]);
             const ticks = page.querySelector("#cellTowersTicks");
             const tickIndexes = [...new Set([0, ...months.map((month, index) => month.endsWith("-01") ? index : -1).filter((index) => index >= 0), months.length - 1])];
             ticks.style.gridTemplateColumns = `repeat(${months.length}, 1fr)`;
