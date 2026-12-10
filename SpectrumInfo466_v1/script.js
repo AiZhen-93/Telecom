@@ -5504,6 +5504,25 @@ if (phoneComboPage) {
 
 const aztAppPage = document.querySelector(".azt-app-page");
 if (aztAppPage) {
+    const appTabs = aztAppPage.querySelector('.azt-app-tabs');
+    const appPanels = aztAppPage.querySelectorAll('[data-app-panel]');
+    appTabs?.addEventListener('click', (event) => {
+        const button = event.target.closest('button[data-panel]');
+        if (!button) return;
+        appTabs.querySelectorAll('button[data-panel]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        appPanels.forEach(panel => { panel.hidden = panel.dataset.appPanel !== button.dataset.panel; });
+        appTabs.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    });
+    const heroSlides = [...aztAppPage.querySelectorAll('.azt-app-hero-slide')];
+    if (heroSlides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let slideIndex = 0;
+        window.setInterval(() => {
+            if (document.hidden) return;
+            heroSlides[slideIndex].classList.remove('is-active');
+            slideIndex = (slideIndex + 1) % heroSlides.length;
+            heroSlides[slideIndex].classList.add('is-active');
+        }, 5000);
+    }
     const lightbox = document.querySelector("#aztAppLightbox");
     const lightboxImage = lightbox?.querySelector("img");
     const lightboxCaption = lightbox?.querySelector("p");
