@@ -7,5 +7,5 @@ DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom
 WhatsNew: (1) 修改遠傳電信手動NR選頻頻段，並提供三星用戶快捷進入ServiceMode (2) 改善LTE虛假TA0的識別 (3) 修復回放模式SIM1/2顯示錯誤的問題
 Announcement: 版本 v1.0.0 (610) 存在儲存回放資料時發生失敗或閃退情況，敬請更新至 v1.0.1 (625)，謝謝。
 ==============
-Allpass: 0->正常 1->限時免費 8->緊急維護
-Forceupdate: 0->正常 1->全部強制更新 2->僅低於最低版本強制更新
+//Allpass: 0->正常 1->限時免費 8->緊急維護
+//Forceupdate: 0->正常 1->全部強制更新 2->僅低於最低版本強制更新
