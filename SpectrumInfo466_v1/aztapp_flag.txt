@@ -1,6 +1,6 @@
 Allpass: 0
 Version: 1.0.1 (632)
-Forceupdate: 0
+Forceupdate: 3
 Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.1-632.apk
