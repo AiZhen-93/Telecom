@@ -5,7 +5,11 @@ Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.1-653.apk
 WhatsNew: (1) 新增無訊號路段標記 (2) [進階功能] log會記錄當下的鎖頻設定，並於回放時標記出來 (3) 改善5G SA的CA頻段偵測及頻率、頻寬顯示 (4) 改善站台藉由多重Timing Advance觀測的定位演算法 (5) 改善首頁分割視窗時，地圖未跟隨遮蔽敏感資料問題 (6) 改善處於網速圖表顯示時無法透過手勢收合/展開按鈕的問題 (7) 改善隧道偵測，避免進入地下場所後仍持續顯示隧道場景 (8) [進階功能] 改善Pixel手機NSA/SA鎖頻相容性 (9) 再次修復部分機型網速圖出現異常峰值問題 (10) 修復授權過期時，部分功能按鈕異常的問題
-Announcement: 0
+Announcement: 已知問題 - 台哥大5G SA gNB站號顯示錯誤，將於12/15凌晨推送更新。
+Announcement_Taeget_version:
+Announcement_Taeget:
 ==============
 //Allpass//: 0->正常 1->限時免費 8->緊急維護
 //Forceupdate//: 0->正常 1->全部推送強制更新 2->僅低於最低版本推送強制更新 3->僅對目標版本推送強制更新
+//Announcement_Taeget_version//: 對特定版本通知
+//Announcement_Taeget//: 對特定版本通知的內容
