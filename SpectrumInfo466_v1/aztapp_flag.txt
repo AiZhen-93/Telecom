@@ -5,7 +5,7 @@ Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.2-679.apk
 WhatsNew: (1) 站台資料庫支援eNB/gNB站台整合顯示 (2) 地圖軌跡色點可選依RSRP/RSRQ或SNR顯示 (3) 新增地圖軌跡交遞標記顯示功能 (4) [進階功能] 新增SIM/eSIM SUCI檢查功能 (5) [海外PLMN] 加入新加坡Starhub、M1 logo (6) 改善地圖中eNB/gNB站台合併判斷 (7) 改善站台資料庫版面呈現 (8) 調整5G SA無TA值手機的gNB站台推估演算法 (9) 基地台頁面單/雙SIM卡檢視現在會記憶住 (10) [進階功能] 改善部分POCO手機鎖頻相容性 (11) [海外PLMN] 修正可調整的gNB ID位元數選項 (12) 修正台灣大哥大5G SA gNB站號格式 (13) 修正地圖中台灣大哥大與原台灣之星eNB個別獨立顯示問題 (14) 修正NR RSRP>-44dBm無法正常顯示問題
-Announcement: 0
+Announcement: 更換SUCI SIM卡了嗎？立即到App進階功能進行檢測！
 Announcement_Taeget_version:
 Announcement_Taeget:
 ==============
