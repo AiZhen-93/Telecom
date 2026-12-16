@@ -1,5 +1,5 @@
 const saPartialCounties = new Set(["台北市", "新北市", "桃園市", "台中市", "台南市", "高雄市"]);
-const saNotActiveCounties = new Set(["苗栗縣", "彰化縣", "雲林縣", "嘉義縣", "嘉義市", "屏東縣"]);
+const saNotActiveCounties = new Set(["新竹縣", "新竹市", "苗栗縣", "彰化縣", "雲林縣", "嘉義縣", "嘉義市", "屏東縣"]);
 const saStatusLabels = { active: "已開台", partial: "部分開台", none: "未開台", unknown: "不明" };
 
 document.querySelectorAll("[data-sa-map]").forEach((stage) => {
