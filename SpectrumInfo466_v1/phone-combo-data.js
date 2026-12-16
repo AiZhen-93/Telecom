@@ -2372,7 +2372,7 @@ window.phoneComboData = {
       },
       "endc": {
         "cht": "n78+LTE 2CA、n1+LTE 3CA、不支援n78+n1+LTE",
-        "fet": "n78+n28+LTE 1CC、不支援n78+n38+LTE、不支援n78+n41+LTE",
+        "fet": "n78+ LTE 2CA、n78+n28+LTE 1CC、不支援n78+n38+LTE、不支援n78+n41+LTE",
         "twm": "不支援n78+n78+LTE"
       },
       "nrFr2": "不支援",
