@@ -1,10 +1,10 @@
 Allpass: 0
-Version: 1.0.3 (686)
+Version: 1.0.4 (702)
 Forceupdate: 0
 Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.3-686.apk
-WhatsNew: (1) 新增168元贊助選項，可取得180天完整功能授權 (2) 新增靜止判斷，減少不必要的GPS/站台定位耗電 (3) [海外PLMN] 新增2G網路介面 (4) [海外PLMN] 加入義大利電信業者頻段資料 (5) 於回放檢視期間，App可持續在背景監測 (6) 改善三星手機台灣大哥大NR手動選頻推斷 (7) 改善App背景運行穩定度 (8) [進階功能] 修正開啟modem數據增強後，shizuku診斷載波數與推測不相符的問題 (9) 修復因GPS時間與裝置同步誤差導致的路徑軌跡丟失問題 (10) 修復站台的推估地址出現縣市鄉鎮衝突的問題
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.4-702.apk
+WhatsNew: (1) 支援遠傳電信eNB與eNB第二碼+5的站台自動合併 (2) 贊助功能支援在另一部裝置完成付款 (3) [海外PLMN] gNB ID Length設定會根據當下上網SIM卡PLMN記憶 (4) [海外PLMN] 加入新加坡電信業者頻段資料 (5) 改善EN-DC下的LTE CA頻段偵測 (6) 新增站台通知彈出顯示選項 (7) 從站台資料庫跳轉到地圖，再返回不會再跳到資料庫頂端 (8) 減少不必要的站台背景解算 (9) 修復App於背景運行或背景/前景切換時出現的異常峰值網速顯示 (10) 修復台灣大哥大eNB/gNB出現兩站gNB同時合併在一起的錯誤 (11) 修復部分手機於雙卡時，另一張卡顯示無訊號的問題
 Announcement: 更換SUCI SIM卡了嗎？ 立即到App進階功能進行檢測！
 Announcement_Taeget_version:
 Announcement_Taeget:
