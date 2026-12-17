@@ -165,10 +165,13 @@
                         <details class="azt-app-faq-item"><summary>此App可以在Google Play商店下載嗎?</summary><p><span>目前暫無上架Play商店的計畫，初次使用需透過外部Apk安裝。但我們已經內建App內更新功能，日後可以直接在App裡面完成新版本安裝。</span></p></details>
                         <details class="azt-app-faq-item"><summary>此App目前只能用台灣三家電信業者嗎?</summary><p><span>目前的確主要是為國內三家電信業者(中華電信、遠傳電信、台灣大哥大)設計，但收到國外的其他電信業者訊號原則上也能正常呈現，只是部分資料可能有缺漏或無法正常顯示，我們正持續優化海外業者顯示，目前香港及日本的電信商已得到顯示優化。</span></p></details>
                         <details class="azt-app-faq-item"><summary>舊手機就可以裝嗎?</summary><p><span>最低的支援版本為Android 10。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>iPhone可以用嗎?</summary><p><span>iOS第三方App皆無法取得行動網路訊號相關資料，因此無法使用喔。</span></p></details>
                         <details class="azt-app-faq-item"><summary>此App需要ROOT權限嗎?</summary><p><span>不需要ROOT權限。</span></p></details>
                         <details class="azt-app-faq-item"><summary>此App可以鎖頻段嗎?</summary><p><span>App為Non-Root設計，無法直接鎖定頻段，但App支援透過Shizuku搭配無線偵錯adb模式配對以支援鎖定頻段等進階功能。實際是否可鎖頻段仍取決於手機modem回應。</span></p></details>
                         <details class="azt-app-faq-item"><summary>此App需要付費嗎?</summary><p><span>App採贊助制度，只要贊助30元即可取得30天完整功能授權。但贊助並非強制，只要對App有貢獻者(包含但不限於協助Debug除錯、功能建議、使用體驗分享等)皆可以獲得不定期的完整功能授權延長。</span></p></details>
                         <details class="azt-app-faq-item"><summary>授權到期了，怎麼辦?</summary><p><span>可以進行贊助，或是填寫表單回報BUG或使用體驗，即可重新獲得完整功能授權。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>授權贊助可以有更長時間的嗎?</summary><p><span>於v1.0.3版已加入180天選項。贊助168元即可取得180天完整功能授權。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>換手機時，原本的授權可以轉移嗎?</summary><p><span>目前授權是跟隨您的裝置，本App無身分帳號機制。若您希望轉移授權到其他裝置，請洽服務信箱 aizhen9393@gmail.com 協助。</span></p></details>
                         <details class="azt-app-faq-item"><summary>此App需要存取哪些權限?</summary><p><span>電話、位置權限為讀取並顯示基地台資訊的必要權限。通知功能則需要允許通知權限。</span></p></details>
                         <details class="azt-app-faq-item"><summary>App是否會回傳我的位置或基地台資料?</summary><p><span>請放心，這些資料僅會儲存在您的手機上，絕不會回傳到外部伺服器，詳情請見App中的隱私權政策。</span></p></details>
                         <details class="azt-app-faq-item"><summary>要如何確認App版本，以及有無新版本?</summary><p><span>可以在「裝置與授權」頁面中查看App版本，若有新版本可下載，旁邊即會出現"有新版本"的按鈕。每日首次打開App時若有新版本，頂部也會出現更新提示訊息。</span></p></details>
@@ -184,6 +187,7 @@
                         <details class="azt-app-faq-item"><summary>CA頻段顯示的組合順序，似乎跟實際上不太一樣?</summary><p><span>這部分我們已經做了多次最佳化調整，如果您發現仍有此情形，可先至設定，將「CA頻段順序推測」改成另一種方式。</span></p></details>
                         <details class="azt-app-faq-item"><summary>只有主頻段有SNR值，CA頻段都沒有顯示?</summary><p><span>這是正常的情況，非Root下大多數情況只能取得P Cell的SNR值</span></p></details>
                         <details class="azt-app-faq-item"><summary>RSRP/RSRQ/SNR的顏色區間是否可以自訂調整?</summary><p><span>目前無法自訂調整。我們已經盡量對應合理的數值區間顏色。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>基地台鐵塔圖示旁邊的頻率，有一個比較大?</summary><p><span>是的，顯示比較大的就是連接的主頻段頻率。</span></p></details>
                         <details class="azt-app-faq-item"><summary>為什麼基地台鐵塔圖示旁邊的頻段有重複的，例如兩個1800MHz?</summary><p><span>鐵塔圖示旁邊的頻段會根據當前連接的電信業者對應顯示，例如中華電信就有兩個1800MHz，對應EARFCN1400及1750，這是正常的。</span></p></details>
                         <details class="azt-app-faq-item"><summary>基地台鐵塔右側的英文燈號分別代表什麼?</summary><p><span>(1) "RRC-CONN"表示當前RRC處於連接狀態。<br>(2) "RRC-IDLE"則為待機狀態。<br>(3) "ULI"表示上層指示(Upper Layer Indication)，即該4G站台具有連接5G NSA的能力。<br>(4) "ENDC"表示雙連結，亦即現在已經連上4G+5G NSA。<br>(5) "DCNR-R"表示NR連接受限(Restriction)，您的SIM卡方案無法連接到5G。<br>(6) "Threm"亮起表示裝置溫度較高，建議停止保持RRC連線、連續上下載等功能。</span></p></details>
                         <details class="azt-app-faq-item"><summary>為什麼基地台eNB號碼顯示為"-"?</summary><p><span>這表示偵測您的手機eNB取值有問題或延遲，為避免造成站台資料庫和定位產生衝突，App進行防寫保護，再取得正確的eNB值會重新顯示。</span></p></details>
@@ -195,16 +199,21 @@
                         <details class="azt-app-faq-item"><summary>連接頻段組合的P、S、Sx、N頻段代表什麼?</summary><p><span>P表示為主頻段(Primary Cell)，但如果當下只有單一載波，會以S (Serving Cell)來顯示。若當下有CA載波聚合，則以S表示為CA頻段(Secondary Cell)，依序為S1、S2、S3、S4。N則是鄰近的訊號(Neighbor Cell)。</span></p></details>
                         <details class="azt-app-faq-item"><summary>為什麼一個TA的距離顯示為144公尺? 不是應該是78公尺嗎?</summary><p><span>根據3GPP定義，一個TA換算下來的確是約78公尺，然後有些手機modem回報的TA值經過實際站址比對，確認為144公尺，原因不明，但這已經被確認，故你會看到顯示為144公尺(通常發生在高通晶片)。</span></p></details>
                         <details class="azt-app-faq-item"><summary>為什麼TA值有時候會變成白色的?</summary><p><span>這表示您可能位於室內場景或是行經隧道路段，因RRU拉遠或洩波電纜等特性，可能出現較高的TA值，但並不代表實際離天線的距離。此情況之下您也不會收到「連接到較遠的站台」通知。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>雙SIM卡檢視時，另一張SIM卡只有主頻段資訊?</summary><p><span>因非上網卡一般不會有CA載波聚合，考量整體版面空間，目前設計為僅顯示主頻段資料。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>5G SA頻寬顯示80MHz + ?，這樣是有NR CA嗎?</summary><p><span>是的。部分手機能讀取到有NR CA，但是無CA頻段資料，因此頻寬會以?顯示。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>台灣大哥大5G SA，只有單一頻段，但上方App中顯示"5G+"?</summary><p><span>您看到的"5G+"為台灣大哥大5G SA的稱號，並非載波聚合的5G+。另遠傳電信會以"超5G"顯示，中華電信會以"真5G"顯示。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>網速圖會週期性的出現一次很高的峰值?</summary><p><span>這通常是開啟了熱點分享所致。受限於Android底層，目前熱點分享出去的流量系統每隔幾秒才會回報一次，導致圖中出現瞬間的網速峰值。</span></p></details>
 
                         <h3 class="azt-app-faq-category" id="azt-faq-map" tabindex="-1">地圖定位相關</h3>
                         <details class="azt-app-faq-item"><summary>為什麼地圖中始終不會嘗試定位基地台?</summary><p><span>(1) 請確認已開啟設定中的"啟用地圖定位功能"，以及"透過定位及訊號推算站台位置"。<br>(2) GPS訊號定位誤差需小於30米，才能做有效定位依據。<br>(3) 手機須保持RRC連線狀態，才能用TA值進行距離定位，您可以在基地台頁面中，點選"RRC CONN"圖示，讓手機保持在RRC連線狀態。<br>(4) 如果您希望在背景/關閉螢幕時持續定位站台，請至設定，將記錄方式改為"始終紀錄軌跡"。</span></p></details>
-                        <details class="azt-app-faq-item"><summary>為什麼圖片上會顯示兩個白色圓圈?</summary><p><span>這是根據TA值判斷的距離範圍，因不同手機modem回報的TA距離有差異，因此會以78米和144為單位分別畫出兩個圓圈。若不想顯示此圓圈，亦可以到設定，將「顯示即時定位TA圈」關閉。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>GPS軌跡時常沒記錄到，且常常定位失效?</summary><p><span>目前要求GPS觀測精度誤差要在30米內才會記錄軌跡並參與站台定位推估，請確認您的手機GPS功能正常，且處於戶外開闊之處。(目前實測GPS收訊性能: 小米&gt;三星&gt;華碩&gt;Pixel)</span></p></details>
+                        <details class="azt-app-faq-item"><summary>為什麼圖面上會顯示兩個白色圓圈?</summary><p><span>這是根據TA值判斷的距離範圍，因不同手機modem回報的TA距離有差異，因此會以78米和144為單位分別畫出兩個圓圈。若不想顯示此圓圈，亦可以到設定，將「顯示即時定位TA圈」關閉。</span></p></details>
                         <details class="azt-app-faq-item"><summary>為什麼基地台推估定位的位置很不準確?</summary><p><span>定位演算法是根據您的實際觀測數據，利用GPS位置及當下的eNB/PCI/RSRP/TA等參數來推估站台位置，若觀測點數量較少(例如僅單方向經過)或數據品質較低(例如GPS精度差、TA遠)，就可能導致定位的誤差較大。</span></p></details>
                         <details class="azt-app-faq-item"><summary>某基地台定位嚴重失準跑掉了，是否可以重設?</summary><p><span>可以到站台資料庫，常按該eNB，選擇"僅刪除定位推估資料"即可。</span></p></details>
                         <details class="azt-app-faq-item"><summary>基地台推估定位結果是否會被共享到網路上?</summary><p><span>不會的，這些資料僅會儲存在您的手機上。若往後欲更換手機，可以將站台資料庫匯出，該CSV檔會保存站台推估的位置資訊。</span></p></details>
                         <details class="azt-app-faq-item"><summary>如果自己知道站台位置，是否可以手動設定站台地址?</summary><p><span>目前尚未提供此功能，但有可能在日後的版本考慮加入。</span></p></details>
                         <details class="azt-app-faq-item"><summary>為什麼同一個基地台顯示在兩個不同位置?</summary><p><span>eNB站台號碼實際為BBU編號，部分採用延伸站或C-RAN架構的站台就會有同eNB有不同實體站址的情形，App會根據您的實際觀測情形進行實體站址拆分。</span></p></details>
-                        <details class="azt-app-faq-item"><summary>為何5G SA基地台都只有顯示"連接過"?</summary><p><span>這表示您的裝置未回傳NR-SA TA值，導致App無法進行距離定位，現階段只能以RSRP和PCI變化來輔助估算概略位置。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>為何5G SA基地台都只有顯示"連接過"?</summary><p><span>這是由於您的手機Modem晶片在SA模式下無法返回TA值，因此無法利用距離進行定位位，現階段只能以RSRP和PCI變化來輔助估算概略位置。</span></p></details>
 
                         <h3 class="azt-app-faq-category" id="azt-faq-replay" tabindex="-1">資料回放相關</h3>
                         <details class="azt-app-faq-item"><summary>如何瀏覽當下過去的測試資料?</summary><p><span>在基地台主畫面，點選右側的「暫停」按鈕，底部即會出現時間軸，可以往前拉動瀏覽先前的資料。</span></p></details>
@@ -231,6 +240,7 @@
                         <h3 class="azt-app-faq-category" id="azt-faq-notifications" tabindex="-1">通知/音效相關</h3>
                         <details class="azt-app-faq-item"><summary>為什麼基地台明明在附近，卻收不到附近基地台的通知?</summary><p><span>(1) 請確認已允許通知權限，並於設定中啟用「基地台在附近時通知我」<br>(2) 可選擇較低的通知門檻，例如「站台可能在附近」。<br>(3) 若您的手機TA值更新緩慢，可以選擇「自訂通知門檻」，然後將「TA值」條件關閉</span></p></details>
                         <details class="azt-app-faq-item"><summary>手機處於震動/靜音模式，卻還是會朗讀通知?</summary><p><span>朗讀通知依據的是手機的媒體音量，請確認媒體音量是否關到零。</span></p></details>
+                        <details class="azt-app-faq-item"><summary>站台相關通知，能以彈出訊息顯示嗎?</summary><p><span>您可以在設定中開啟"彈出站台通知橫幅"，或是於Android應用程式設定將通知設為彈出顯示。</span></p></details>
                     </div>
                 </div>
             </section>
