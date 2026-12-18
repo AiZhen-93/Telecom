@@ -1,10 +1,10 @@
 Allpass: 0
-Version: 1.0.4 (702)
+Version: 1.0.5 (719)
 Forceupdate: 0
 Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.4-702.apk
-WhatsNew: (1) 支援遠傳電信eNB與eNB第二碼+5的站台自動合併 (2) 贊助功能支援在另一部裝置完成付款 (3) [海外PLMN] gNB ID Length設定會根據當下上網SIM卡PLMN記憶 (4) [海外PLMN] 加入新加坡電信業者頻段資料 (5) 改善EN-DC下的LTE CA頻段偵測 (6) 新增站台通知彈出顯示選項 (7) 從站台資料庫跳轉到地圖，再返回不會再跳到資料庫頂端 (8) 減少不必要的站台背景解算 (9) 修復App於背景運行或背景/前景切換時出現的異常峰值網速顯示 (10) 修復台灣大哥大eNB/gNB出現兩站gNB同時合併在一起的錯誤 (11) 修復部分手機於雙卡時，另一張卡顯示無訊號的問題
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.5-719.apk
+WhatsNew: (1) 新增觀測載波數記錄與上報 (2) 新增Cloudflare和LibreSpeed連續測速伺服器可選 (3) 現已支援中華5G NSA，LTE 5CA+NR顯示 (4) 新增中華電信5G SA稱號 (5) 新增5G SA Handover和TAU事件 (6) 增加累積觀測3小時以上資料保存提示 (7) 增加開啟熱點提示，最高網速顯示將不正確的訊息 (8) [進階功能] 改善部分手機NR SA鎖定相容性 (9) [進階功能] 改善部分VIVO手機鎖頻相容性 (10) 改善低最小寬度裝置的畫面顯示排版 (11) 修復雙卡時，副卡TAC偶發混入導致誤識別成TAU事件的錯誤
 Announcement: 更換SUCI SIM卡了嗎？ 立即到App進階功能進行檢測！
 Announcement_Taeget_version:
 Announcement_Taeget:
