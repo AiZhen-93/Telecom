@@ -1,10 +1,10 @@
 Allpass: 0
-Version: 1.0.6 (732)
+Version: 1.0.7 (748)
 Forceupdate: 0
 Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.6-732.apk
-WhatsNew: (1) 回放zlog也可以檢視期間的擬真事件了 (2) 新增更新最佳化流程，降低首次開啟的操作卡頓 (3) 以站台TAC/eNB號碼推估顯示概略行政區 (4) 事件頁面新增類別標籤顯示 (5) 新增語音通話(VoiceCall)事件 (6) 將NR_TAU事件名稱更為Mobility Registration Update (7) 優化遠傳電信5G SA CA載波識別與推測 (8) 無SIM卡或飛航模式已開啟會對應顯示相應圖示 (9) 微調部分版面顯示 (10) 修復部分裝置因無頻寬回傳導致無法進行觀測載波數識別的問題 (11) [進階功能] 修復部分裝置無法正常解除鎖頻的情形 (12) [進階功能] 修復部分裝置開始modem數據增強後出現相同載波顯示問題
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.7-748.apk
+WhatsNew: (1) 5G SA開台共享地圖上線囉！ (2) 新增IMS狀態燈號及失效通知提醒 (3) 以站台TAC/eNB號碼推估顯示概略行政區 (4) 語音通話(VoiceCall)事件會顯示經由IMS VoLTE/VoNR/VoWi-Fi (5) 加入藉由鄉鎮邊界座標來輔助判斷站台所在行政區 (6) [進階功能] 改善部分紅米手機鎖頻相容性
 Announcement: 更換SUCI SIM卡了嗎？ 立即到App進階功能進行檢測！
 Announcement_Taeget_version:
 Announcement_Taeget:
