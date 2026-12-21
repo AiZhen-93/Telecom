@@ -1884,6 +1884,10 @@ a {
 .sa-ca-table col:nth-child(even) { width: 11.111%; }
 .sa-ca-table th, .sa-ca-table td { padding: 0.7rem 0.55rem; border: 1px solid rgba(139, 232, 255, 0.18); text-align: center; overflow-wrap: anywhere; }
 .sa-ca-table thead th { background: rgba(82, 169, 255, 0.12); color: var(--text); }
+.sa-ca-table thead th.sa-ca-cht { background: rgba(31, 143, 255, 0.18); }
+.sa-ca-table thead th.sa-ca-fet { background: rgba(255, 66, 66, 0.18); }
+.sa-ca-table thead th.sa-ca-twm { background: rgba(242, 159, 39, 0.18); }
+.sa-ca-table thead th small { font-size: 0.8em; }
 .sa-support { display: inline-flex; gap: 4px; vertical-align: middle; }
 .sa-support i { width: 15px; height: 9px; border-radius: 4px; background: #687177; }
 .sa-support-low i:first-child { background: #ef4b50; }
@@ -1921,16 +1925,18 @@ a {
     overflow-x: auto;
 }
 .sa-map-card { grid-template-rows: auto auto 1fr; }
-.sa-map-cht { --sa-active: #2b9fff; --sa-partial: #1c5a8b; }
+.sa-map-cht { --sa-active: #2b9fff; --sa-partial: #1c5a8b; --sa-spot: #12344f; }
 .sa-map-fet { --sa-active: #ff5454; --sa-partial: #a52c32; }
 .sa-map-twm { --sa-active: #ff9a28; --sa-partial: #a65b19; }
 .sa-map-card .sa-legend-active { background: var(--sa-active); }
 .sa-map-card .sa-legend-partial { background: var(--sa-partial); }
+.sa-map-card .sa-legend-spot { background: var(--sa-spot); }
 .sa-map-card .sa-legend-none { background: #343a40; }
 .sa-map-card .sa-legend-unknown { background: #899197; }
 .sa-map-islands { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.82rem; color: var(--text); }
 .sa-map-islands span::before { content: ""; display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.35rem; border: 1px solid #aab4bb; border-radius: 2px; }
 .sa-island-active::before { background: var(--sa-active); }
+.sa-island-spot::before { background: var(--sa-spot); }
 .sa-island-none::before { background: #343a40; }
 .sa-island-unknown::before { background: #899197; }
 .refarming-map-section {
@@ -11413,6 +11419,8 @@ body.is-line-invite-disabled .status-line-link {
 :root[data-theme="light"] .sa-map-card .refarming-map .sa-status-active { fill: var(--sa-active); }
 .sa-map-card .refarming-map .sa-status-partial,
 :root[data-theme="light"] .sa-map-card .refarming-map .sa-status-partial { fill: var(--sa-partial); }
+.sa-map-card .refarming-map .sa-status-spot,
+:root[data-theme="light"] .sa-map-card .refarming-map .sa-status-spot { fill: var(--sa-spot); }
 .sa-map-card .refarming-map .sa-status-none,
 :root[data-theme="light"] .sa-map-card .refarming-map .sa-status-none { fill: #343a40; }
 .sa-map-card .refarming-map .sa-status-unknown,

@@ -1,7 +1,7 @@
 const saAmbrData = [
     { key: "cht", name: "中華電信", icon: "CHT_icon.png", rows: [
         { dl: 550, ul: 220, plans: ["$599 / $799 / $999 / $1199"] },
-        { dl: 110, ul: 320, plans: ["$1399 / $1599"] },
+        { dl: 1100, ul: 330, plans: ["$1399 / $1599"] },
         { dl: 1600, ul: 440, plans: ["$1799 / $2699"] },
     ] },
     { key: "fet", name: "遠傳電信", icon: "FET_icon.jpg", rows: [
