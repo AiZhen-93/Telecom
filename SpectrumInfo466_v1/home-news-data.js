@@ -1,5 +1,65 @@
 window.homeNewsData = [
   {
+    "source": "回報",
+    "date": "2026/12/21",
+    "category": "授權升級",
+    "operator": "中華電信",
+    "area": "台中",
+    "site": "少數",
+    "content": "中華電信5G SA 已確認啟用NR 3CA (n78+n1+n8)",
+    "link": null
+  },
+  {
+    "source": "實測",
+    "date": "2026/12/21",
+    "category": "核網升級",
+    "operator": "中華電信",
+    "area": "各縣市市區",
+    "site": "部分",
+    "content": "中華電信5G SA終於開台啦！",
+    "link": "https://youtu.be/-qXB1SDbYiA"
+  },
+  {
+    "source": "回報",
+    "date": "2026/12/3",
+    "category": "授權升級",
+    "operator": "遠傳電信",
+    "area": "新北",
+    "site": "少數",
+    "content": "遠傳電信5G SA 已確認啟用NR 3CA (n28+n38+n78)",
+    "link": "https://youtu.be/bPtZAiWqrbY"
+  },
+  {
+    "source": "實測",
+    "date": "2026/12/3",
+    "category": "授權升級",
+    "operator": "台哥大",
+    "area": "全區",
+    "site": "部分",
+    "content": "台灣大哥大5G SA 已確認啟用NR 3CA (n78+n28+n78)",
+    "link": "https://youtu.be/jTeA60c5Q4Y"
+  },
+  {
+    "source": "實測",
+    "date": "2026/12/3",
+    "category": "授權升級",
+    "operator": "遠傳電信",
+    "area": "六都",
+    "site": "部分",
+    "content": "遠傳電信5G SA開台了！n78 UL MIMO峰值可達240Mbps！",
+    "link": "https://youtu.be/7FKiu32BdMc"
+  },
+  {
+    "source": "實測",
+    "date": "2026/12/1",
+    "category": "核網升級",
+    "operator": "台哥大",
+    "area": "全區",
+    "site": "多數",
+    "content": "台灣大哥大5G SA搶先開台了！全台都可以連",
+    "link": "https://youtu.be/Je2lTbsaOSQ"
+  },
+  {
     "source": "業者",
     "date": "2026/11/30",
     "category": "核網升級",

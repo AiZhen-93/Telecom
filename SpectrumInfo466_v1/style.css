@@ -1866,6 +1866,30 @@ a {
     margin-bottom: 1.5rem;
 }
 
+.sa-ca-section { display: grid; gap: 1rem; margin-bottom: 1.5rem; min-width: 0; }
+.sa-vonr-section { display: grid; gap: 1rem; margin-bottom: 1.5rem; }
+.sa-vonr-section h2 { margin: 0; font-size: 1.2rem; }
+.sa-vonr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid rgba(139, 232, 255, 0.18); }
+.sa-vonr-carrier { display: grid; gap: 0.65rem; padding: 0.8rem; text-align: center; }
+.sa-vonr-carrier + .sa-vonr-carrier { border-left: 1px solid rgba(139, 232, 255, 0.18); }
+.sa-vonr-carrier > span { display: flex; align-items: center; justify-content: center; gap: 0.4rem; }
+.sa-vonr-icon { display: inline-flex; width: 1.25rem; height: 1.25rem; align-items: center; justify-content: center; border-radius: 50%; color: #fff; font-size: 0.9rem; font-style: normal; font-weight: 800; line-height: 1; }
+.sa-vonr-icon.is-inactive { background: #687177; }
+.sa-vonr-icon.is-active { background: #168451; }
+@media (max-width: 380px) { .sa-vonr-carrier { padding: 0.65rem 0.2rem; font-size: 0.85rem; } }
+.sa-ca-section h2 { margin: 0; font-size: 1.2rem; }
+.sa-ca-scroll { overflow-x: auto; }
+.sa-ca-table { width: 100%; min-width: 66rem; table-layout: fixed; border-collapse: collapse; }
+.sa-ca-table col:nth-child(odd) { width: 22.222%; }
+.sa-ca-table col:nth-child(even) { width: 11.111%; }
+.sa-ca-table th, .sa-ca-table td { padding: 0.7rem 0.55rem; border: 1px solid rgba(139, 232, 255, 0.18); text-align: center; overflow-wrap: anywhere; }
+.sa-ca-table thead th { background: rgba(82, 169, 255, 0.12); color: var(--text); }
+.sa-support { display: inline-flex; gap: 4px; vertical-align: middle; }
+.sa-support i { width: 15px; height: 9px; border-radius: 4px; background: #687177; }
+.sa-support-low i:first-child { background: #ef4b50; }
+.sa-support-medium i:nth-child(-n+2) { background: #e4b632; }
+.sa-support-high i { background: #32b779; }
+
 .sa-test-videos h2 {
     margin: 0;
     font-size: 1.2rem;
@@ -4140,6 +4164,11 @@ td.n257-column .combo-value {
     height: auto;
     filter: drop-shadow(0 0 10px color-mix(in srgb, var(--ambr-color), transparent 62%));
 }
+
+.sa-ambr-section { margin-bottom: 1.5rem; }
+.sa-ambr-sim { position: relative; display: inline-block; width: 2.15rem; }
+.sa-ambr-sim img { display: block; }
+.sa-ambr-sim > span { position: absolute; left: 0; right: 0; top: 61%; color: #fff; font-size: 0.43rem; line-height: 1; font-weight: 800; text-align: center; text-shadow: 0 1px 2px #000, 0 0 3px #000; }
 
 .ambr-row.is-retired .ambr-rate img {
     filter: grayscale(1) brightness(0.72);
