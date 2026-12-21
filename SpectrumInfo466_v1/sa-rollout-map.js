@@ -1,5 +1,6 @@
 const saPartialCounties = new Set(["台北市", "新北市", "桃園市", "台中市", "台南市", "高雄市"]);
 const saNotActiveCounties = new Set(["新竹縣", "新竹市", "苗栗縣", "彰化縣", "雲林縣", "嘉義縣", "嘉義市", "屏東縣"]);
+const saChtPartialCounties = new Set(["新北市", "桃園市", "新竹縣", "新竹市", "苗栗縣", "台中市", "彰化縣", "雲林縣", "嘉義縣", "嘉義市", "台南市", "高雄市"]);
 const saStatusLabels = { active: "已開台", partial: "部分開台", none: "未開台", unknown: "不明" };
 
 document.querySelectorAll("[data-sa-map]").forEach((stage) => {
@@ -14,7 +15,7 @@ document.querySelectorAll("[data-sa-map]").forEach((stage) => {
     tooltip.setAttribute("role", "status");
 
     taiwanMapCountyPaths.forEach((county) => {
-        const status = carrier === "cht" ? "none" : carrier === "twm" ? "active" :
+        const status = carrier === "cht" ? (county.name === "台北市" ? "active" : saChtPartialCounties.has(county.name) ? "partial" : "none") : carrier === "twm" ? "active" :
             saPartialCounties.has(county.name) ? "partial" : saNotActiveCounties.has(county.name) ? "none" : "unknown";
         const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
         path.setAttribute("d", county.path);
