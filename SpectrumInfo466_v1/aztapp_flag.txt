@@ -1,9 +1,9 @@
 Allpass: 0
-Version: 1.0.7 (758)
+Version: 1.0.7 (760)
 Forceupdate: 0
 Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.7-758.apk
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.7-760.apk
 WhatsNew: (1) 5G SA開台共享地圖，現在可以檢視開台頻段資料 (2) 改善5G SA開台共享地圖版面 (3) 修改IMS失效通知訊息及音效
 Announcement: 5G SA開台共享地圖上線啦～ 歡迎上傳您的5G SA觀測訊號！
 Announcement_Taeget_version:
