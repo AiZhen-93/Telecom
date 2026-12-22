@@ -4,7 +4,7 @@ Forceupdate: 0
 Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.8-767.apk
-WhatsNew: (1) 新增網路狀態圖示，有沒有連到SA一眼就能看出 (2) 改善連續下載測試功能在低速率限制下的穩定性 (3) 調整特殊連接及較遠的站台通知設定及條件 (4) 修復斷線短暫收到其他業者訊號後，仍持續顯示其他業者的情形
+WhatsNew: (1) 新增網路狀態圖示，有沒有連到SA一眼就能看出 (2) 改善連續下載測試功能在低速率限制下的穩定性 (3) 調整特殊連接及較遠的站台通知設定及條件 (4) 修復斷線短暫收到其他業者訊號後，無法恢復正確業者顯示之問題
 Announcement: 5G SA開台共享地圖上線啦～ 歡迎上傳您的5G SA觀測訊號！
 Announcement_Taeget_version:
 Announcement_Taeget:
