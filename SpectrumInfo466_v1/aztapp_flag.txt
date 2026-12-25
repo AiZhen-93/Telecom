@@ -5,7 +5,7 @@ Forceupdate_Minimum:
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.8-770.apk
 WhatsNew: (1) 可以透過狀態列結束App (2) 修復無法觀測到僅配置gNB(無TAC)的5G SA站台之問題
-Announcement: 12/26 00:00~02:00將進行5G SA開台共享地圖資料庫維護及調整作業，期間App可能會有短暫無法進入之情形，造成不便之處敬請見諒。
+Announcement: 12/26 00:00~04:00將進行5G SA開台共享地圖資料庫維護及調整作業，期間App可能會有短暫無法進入之情形，造成不便之處敬請見諒。
 Announcement_Taeget_version:
 Announcement_Taeget:
 ==============
