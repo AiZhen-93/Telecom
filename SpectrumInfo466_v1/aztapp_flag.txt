@@ -1,7 +1,7 @@
 Allpass: 0
 Version: 1.0.9 (787)
-Forceupdate: 0
-Forceupdate_Minimum:
+Forceupdate: 2
+Forceupdate_Minimum: 1.0.7 (751)
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.9-787.apk
 WhatsNew: (1) 5G SA開台共享地圖可以查看自己的上傳資料，並加入貢獻獎勵機制 (2) 地圖可整合業者官方涵蓋底圖顯示 (3) 分割視窗可以自由調整比例(地圖25%~50%) (4) 連續下載測試新增累積流量顯示和網速圖限速線 (5) 已確認遠傳電信5G gNB ID Length採用26bit格式 (6) 改善LTE RSRP出現高於-44dBm的極強訊號時無法正常顯示的問題 (7) 修復不同版本站台資料庫CSV檔匯入失敗的問題 (8) 修復部分裝置採3碼MNC取值因而出現不明電信業者通知的問題 (9) 修復過去3小時曾手動儲存zlog，仍收到資料累積提醒的問題 (10) 修正使用Android分割視窗功能時，App誤觸發寬螢幕雙視窗檢視的問題
