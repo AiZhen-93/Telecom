@@ -1,10 +1,10 @@
 Allpass: 0
-Version: 1.0.9 (790)
+Version: 1.0.9 (793)
 Forceupdate: 2
 Forceupdate_Minimum: 1.0.7 (751)
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.9-790.apk
-WhatsNew: (1) 加入定位服務權限相關提示訊息 (2) 改善遠傳電信5G SA gNB 26bit合併回推判斷方法 (3) [進階功能] 改善部分VIVO手機鎖頻相容性 (4) [海外PLMN] 更新部分日本電信業者頻段資料 (5) 修復中華電信SA TAC為50結尾會被拒絕寫入資料庫的問題
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.9-793.apk
+WhatsNew: (1) 5G SA開台共享地圖可以看到已有實際觀測但未開台SA的地區 (2) 大幅改善5G SA開台共享地圖資料庫架構，降低最多98%讀取列數
 Announcement: 0
 Announcement_Taeget_version:
 Announcement_Taeget:
