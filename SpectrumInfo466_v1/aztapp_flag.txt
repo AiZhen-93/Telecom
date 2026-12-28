@@ -1,10 +1,10 @@
 Allpass: 0
-Version: 1.0.9 (793)
+Version: 1.1.0 (808)
 Forceupdate: 2
 Forceupdate_Minimum: 1.0.7 (751)
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.0.9-793.apk
-WhatsNew: (1) 5G SA開台共享地圖可以看到已有實際觀測但未開台SA的地區 (2) 大幅改善5G SA開台共享地圖資料庫架構，降低最多98%讀取列數
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.1.0-808.apk
+WhatsNew: (1) 新增手動校正站台位置功能(支援移位、扇區調整、站址拆分/合併 (2) 新一代站台推估演算法更新(裝置部分觀測站台將會陸續重新解算) (3) 加入行動基地台車識別機制與跨年相關準備 (4) 支援一次刪除多筆站台資料 (5) 常駐通知可顯示兩張SIM卡資訊
 Announcement: 0
 Announcement_Taeget_version:
 Announcement_Taeget:
