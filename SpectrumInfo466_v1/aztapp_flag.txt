@@ -1,10 +1,10 @@
 Allpass: 0
-Version: 1.1.0 (808)
+Version: 1.1.1 (821)
 Forceupdate: 2
 Forceupdate_Minimum: 1.0.7 (751)
 Forceupdate_Target: 1.0.1 (631)
-DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.1.0-808.apk
-WhatsNew: (1) 新增手動校正站台位置功能(支援移位、扇區調整、站址拆分/合併 (2) 新一代站台推估演算法更新(裝置部分觀測站台將會陸續重新解算) (3) 加入行動基地台車識別機制與跨年相關準備 (4) 支援一次刪除多筆站台資料 (5) 常駐通知可顯示兩張SIM卡資訊
+DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.1.1-821.apk
+WhatsNew: (1) [進階功能] 新增三星5G SA封印解除功能(需連接到另一部手機) (2) 改善手動修正站台位置導致的SA開台地圖鄉鎮衝突處理 (3) [進階功能] 改善中途更換SIM卡後導致的鎖頻套用失敗問題 (4) 修復部分ASUS手機因系統未回報LTE-A，導致CA頻段遭抑制無法正常顯示的問題 (5) 修復授權到期後，雙視窗檢視出現重複基地台頁面的錯誤
 Announcement: 0
 Announcement_Taeget_version:
 Announcement_Taeget:
