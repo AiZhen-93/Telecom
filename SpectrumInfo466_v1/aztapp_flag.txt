@@ -1,11 +1,11 @@
-Allpass: 0
+Allpass: 1
 Version: 1.1.1 (821)
 Forceupdate: 2
 Forceupdate_Minimum: 1.0.7 (751)
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.1.1-821.apk
 WhatsNew: (1) [進階功能] 新增三星5G SA封印解除功能(需連接到另一部手機) (2) 改善手動修正站台位置導致的SA開台地圖鄉鎮衝突處理 (3) [進階功能] 改善中途更換SIM卡後導致的鎖頻套用失敗問題 (4) 修復部分ASUS手機因系統未回報LTE-A，導致CA頻段遭抑制無法正常顯示的問題 (5) 修復授權到期後，雙視窗檢視出現重複基地台頁面的錯誤
-Announcement: 0
+Announcement: 12/31~1/1 App現免授權，一同迎接2027！
 Announcement_Taeget_version:
 Announcement_Taeget:
 ==============
