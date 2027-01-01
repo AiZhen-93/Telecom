@@ -1,11 +1,11 @@
-Allpass: 1
+Allpass: 0
 Version: 1.1.2 (836)
 Forceupdate: 2
 Forceupdate_Minimum: 1.1.0 (808)
 Forceupdate_Target: 1.0.1 (631)
 DLlink: https://aizhen-license.2010magnitude.workers.dev/download/aizhen-telecom-1.1.2-836.apk
 WhatsNew: (1) 新增自訂站台命名功能 (2) 新增站台定位手動執行集中解算功能 (3) [海外PLMN] 加入韓國電信業者頻段資料 (4) 改進站台位置推估邊界條件，避免站台被定位到海裡 (5) 站台資料庫CSV檔現已可整合手動校正的位置和射向資料 (6) 降低出現中華電信5G SA n8頻段時，NR CA仍強行顯示為n1的情形 (7) 跨年期間暫停發送識別為行動車的特殊站台通知 (8) [海外PLMN] 修正部分CA頻寬缺漏顯示問題 (9) 修正預測返回提示被遮擋的問題
-Announcement: 12/31~1/1 App限免授權，一同迎接2027！
+Announcement: 0
 Announcement_Taeget_version:
 Announcement_Taeget:
 ==============
